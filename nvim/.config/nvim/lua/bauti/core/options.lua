@@ -37,3 +37,5 @@ opt.splitbelow = true -- split horizontal window to the bottom
 
 -- turn off swapfile
 opt.swapfile = false
+
+opt.showtabline = 0 -- never show the tab bar
